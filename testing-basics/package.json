@@ -1,0 +1,12 @@
+{
+  "name": "testing-basics",
+  "version": "1.0.0",
+  "description": "Практические задания по основам тестирования на JavaScript",
+  "main": "src/tasks.js",
+  "scripts": {
+    "test": "jest --runInBand"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
