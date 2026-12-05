@@ -1,0 +1,25 @@
+{
+  "name": "selenium-web-testing-coursework",
+  "version": "1.0.0",
+  "description": "Автоматизация семи тестовых заданий с помощью JavaScript, Selenium WebDriver и Mocha",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha --timeout 120000 \"tests/**/*.spec.js\"",
+    "test:todo": "mocha --timeout 120000 tests/01-todo.spec.js",
+    "test:internet": "mocha --timeout 60000 tests/02-auth.spec.js tests/03-windows.spec.js tests/04-alerts.spec.js tests/05-dynamic-loading.spec.js",
+    "test:mospolytech": "mocha --timeout 120000 tests/06-mospolytech.spec.js",
+    "test:demoblaze": "mocha --timeout 90000 tests/07-demoblaze.spec.js"
+  },
+  "keywords": [
+    "selenium",
+    "webdriver",
+    "mocha",
+    "javascript",
+    "testing"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "mocha": "^11.1.0",
+    "selenium-webdriver": "^4.28.1"
+  }
+}
